@@ -6,9 +6,9 @@ an explainable analyst dashboard, a REST API and MLflow-tracked models.
 
 ## Demo
 
-[![Watch the 100-second demo](docs/demo/poster.jpg)](docs/demo/demo.mp4)
+![Dashboard demo: searching a bank, hovering charts and definitions, switching stress scenarios, and reading the model-validation page](docs/demo/demo.gif)
 
-*Click to watch the screen recording (100 seconds, silent, captioned, MP4). It follows a real session: searching a bank, hovering definitions and charts, changing the history window, opening the score breakdown, switching stress scenarios, tracing a shock through the knowledge graph and reading the model-validation page.*
+*A 70-second captioned walkthrough with a visible cursor: searching a bank, hovering definitions and charts, changing the history window, opening the score breakdown, switching stress scenarios, tracing a shock through the knowledge graph and reading the model-validation page. [Full-quality MP4](docs/demo/demo.mp4) (100 seconds, 1280x720).*
 
 ![Bank profile page](docs/screenshots/bank-profile.png)
 
