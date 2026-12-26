@@ -1,0 +1,15 @@
+.venv/
+data/
+mlruns/
+mlflow.db
+__pycache__/
+*.pyc
+.pytest_cache/
+mlflow/
+
+# local backups and tooling
+data_gold_backup_before_review/
+.claude/settings.local.json
+.impeccable/
+DESIGN.backup.md
+.claude/

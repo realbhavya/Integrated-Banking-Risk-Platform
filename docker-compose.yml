@@ -1,0 +1,28 @@
+# Build the data first (on the host: `brisk all`, or in a container: `docker compose run --rm pipeline`),
+# then `docker compose up api dashboard mlflow` (API :8000, dashboard :8501, MLflow :5001).
+x-brisk: &brisk
+  build: .
+  image: brisk:latest   # one image shared by every service
+  volumes:
+    - ./data:/app/data
+    - ./mlflow:/app/mlflow
+    - ./mlruns:/app/mlruns   # artefacts of runs made in the container
+
+services:
+  pipeline:
+    <<: *brisk
+    command: ["brisk", "all"]
+    profiles: ["pipeline"]
+  api:
+    <<: *brisk
+    command: ["brisk", "api"]
+    ports: ["8000:8000"]
+  dashboard:
+    <<: *brisk
+    working_dir: /app/src/brisk/dashboard   # Streamlit reads the theme from .streamlit/ in the working directory
+    command: ["streamlit", "run", "app.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+    ports: ["8501:8501"]
+  mlflow:
+    <<: *brisk
+    command: ["mlflow", "ui", "--backend-store-uri", "sqlite:////app/mlflow/mlflow.db", "--host", "0.0.0.0", "--port", "5000"]
+    ports: ["5001:5000"]   # host 5001: 5000 is often taken

@@ -1,0 +1,29 @@
+# Modern Professional Enterprise theme (DESIGN.md). Streamlit cannot read CSS variables, so these repeat
+# design-tokens.css; tests/test_core.py fails if a colour drifts.
+[theme]
+base = "light"
+primaryColor = "#3b82f6"
+backgroundColor = "#f8f9fa"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#212529"
+linkColor = "#3b82f6"
+borderColor = "#e9ecef"
+dataframeHeaderBackgroundColor = "#f8f9fa"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap, sans-serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap, monospace"
+baseFontSize = 13
+baseFontWeight = 400
+headingFontSizes = ["22px", "14px", "14px", "13px", "13px", "12px"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+metricValueFontSize = "30px"
+baseRadius = "8px"
+buttonRadius = "6px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "24px"
+paddingBottom = "0px"
+
+[theme.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8f9fa"
+borderColor = "#e9ecef"
