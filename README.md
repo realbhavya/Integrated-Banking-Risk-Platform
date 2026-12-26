@@ -4,6 +4,12 @@ Risk scoring, failure early warning, forecasting and **cross-risk stress testing
 US bank** (about 4,300 today; 715k bank-quarters since 2001), built entirely on free public data, with
 an explainable analyst dashboard, a REST API and MLflow-tracked models.
 
+## Demo
+
+![Demo: a scroll through the dashboard's five pages](docs/demo/demo.gif)
+
+*Silent walkthrough of the five pages: Bank profile, Watchlist, Stress tests, Knowledge graph, and Model validation.*
+
 ![Bank profile page](docs/screenshots/bank-profile.png)
 
 **Stack:** Python 3.12 · Parquet lake (bronze / silver / gold) + DuckDB · scikit-learn, LightGBM,
@@ -13,23 +19,24 @@ statsmodels, ruptures · NetworkX + SciPy · MLflow · FastAPI · Streamlit + Pl
 
 ## Contents
 
-1. [What it does](#what-it-does)
-2. [Screenshots](#screenshots)
-3. [Headline results](#headline-results)
-4. [Quick start](#quick-start)
-5. [Using the dashboard](#using-the-dashboard)
-6. [Architecture](#architecture)
-7. [Data sources](#data-sources)
-8. [Methodology](#methodology)
-9. [Validation and honest limits](#validation-and-honest-limits)
-10. [Keeping data fresh](#keeping-data-fresh)
-11. [Configuration](#configuration)
-12. [CLI and API reference](#cli-and-api-reference)
-13. [Project layout](#project-layout)
-14. [Testing](#testing)
-15. [Docker](#docker)
-16. [Known gaps and roadmap](#known-gaps-and-roadmap)
-17. [Disclaimer and data credits](#disclaimer-and-data-credits)
+1. [Demo](#demo)
+2. [What it does](#what-it-does)
+3. [Screenshots](#screenshots)
+4. [Headline results](#headline-results)
+5. [Quick start](#quick-start)
+6. [Using the dashboard](#using-the-dashboard)
+7. [Architecture](#architecture)
+8. [Data sources](#data-sources)
+9. [Methodology](#methodology)
+10. [Validation and honest limits](#validation-and-honest-limits)
+11. [Keeping data fresh](#keeping-data-fresh)
+12. [Configuration](#configuration)
+13. [CLI and API reference](#cli-and-api-reference)
+14. [Project layout](#project-layout)
+15. [Testing](#testing)
+16. [Docker](#docker)
+17. [Known gaps and roadmap](#known-gaps-and-roadmap)
+18. [Disclaimer and data credits](#disclaimer-and-data-credits)
 
 ---
 
