@@ -358,7 +358,10 @@ dashboard redesign.
 - Automatic CFPB download; re-fetch of restated quarters.
 - Workspace selector and Filter controls from the original design brief; shorter history ranges (1D / 7D / 30D).
 - Mobile-width layout has not been checked.
-- Choose and add a licence file before reuse.
+
+## Licence
+
+Released under the [MIT License](LICENSE).
 
 ## Disclaimer and data credits
 
